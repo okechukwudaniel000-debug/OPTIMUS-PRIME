@@ -1,0 +1,6 @@
+{
+  "name": "OPTIMUS PRIME — STAGE 01 AUTOBOT HANGAR",
+  "description": "Interactive 3D mechanical transformation showcase featuring Optimus Prime (OP-01) built from a unified 97-joint chassis inside a 52m Autobot Hangar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

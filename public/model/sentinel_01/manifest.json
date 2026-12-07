@@ -1,0 +1,26 @@
+{
+  "totalBytes": 37750000,
+  "sha256": "ad851f7e0dcf00fa69c1164211ec87a8b3212117fec89d818fe4f49e01eafb5b",
+  "parts": [
+    {
+      "name": "sentinel_01.part0.bin",
+      "bytes": 8000000
+    },
+    {
+      "name": "sentinel_01.part1.bin",
+      "bytes": 8000000
+    },
+    {
+      "name": "sentinel_01.part2.bin",
+      "bytes": 8000000
+    },
+    {
+      "name": "sentinel_01.part3.bin",
+      "bytes": 8000000
+    },
+    {
+      "name": "sentinel_01.part4.bin",
+      "bytes": 5750000
+    }
+  ]
+}
